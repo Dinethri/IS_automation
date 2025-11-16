@@ -1,0 +1,32 @@
+# Node.js dependencies
+node_modules/
+
+# Playwright-specific outputs
+/test-results/
+/playwright-report/
+/blob-report/
+playwright/.auth/ # For storing authenticated browser state if used
+
+# Build artifacts (if applicable)
+/dist/
+/build/
+
+# IDE and OS specific files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Log files
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Other temporary files
+tmp/
